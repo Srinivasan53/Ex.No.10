@@ -1,7 +1,7 @@
 # Ex No:10
 Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
-## Date: 07-12-2026
-## Register Number: 212224060285
+## Date: 08-12-2026
+## Register Number: 212224220105
 
 ## Aim:
 To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
